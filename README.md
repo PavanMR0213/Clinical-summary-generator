@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Clinical Summary Generator
 
 ### System Architecture
@@ -93,3 +94,6 @@ Generates clinician-grade, evidence-based patient summaries from CSV EHR data us
 The screenshot below shows the application running successfully.
 The clinical summary is not generated due to OpenAI API quota limitations, not due to a code or system error.
 ![alt text](image.png)
+=======
+# Clinical-summary-generator
+>>>>>>> 66ca836a74f69a672abbf186285a9df67495ba1a
