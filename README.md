@@ -90,7 +90,7 @@
 ### Description
 Generates clinician-grade, evidence-based patient summaries from CSV EHR data using an LLM.
 
-### Please fine attached image
+### Please find attached image
 The screenshot below shows the application running successfully.
 The clinical summary is not generated due to OpenAI API quota limitations, not due to a code or system error.
 ![alt text](image.png)
